@@ -30,11 +30,12 @@ Alongside these projects, I am involved in collaborative machine-learning resear
 
 | Area | Methods and tools |
 | --- | --- |
-| Structure-based drug discovery | Virtual screening, molecular docking, protein–protein interface targeting, binding-pocket characterization, protein–ligand interaction analysis |
-| Molecular modeling and simulation | AMBER, NAMD, GROMACS, steered and targeted MD, trajectory analysis, MM/PBSA |
-| Structural bioinformatics | AlphaFold, homology modeling, BLAST, multiple sequence alignment |
-| Scientific visualization | VMD, PyMOL, Chimera/ChimeraX, Matplotlib |
-| Scientific computing | Python, R, NumPy, Pandas, Bash, Linux, Slurm, HPC |
+| **Structure-based drug discovery** | Virtual screening, molecular docking, protein–protein interface targeting, binding-site identification and pocket characterization, ligand binding-pose analysis, protein–ligand interaction analysis, protein structure analysis, computational hit identification |
+| **Molecular modeling and simulation** | AMBER, NAMD, GROMACS, steered and targeted MD, conformational sampling, protein conformational dynamics, trajectory analysis (CPPTRAJ), MM/PBSA, allosteric and conformational analysis |
+| **Protein biophysics and experimental data analysis** | Protein stability (ΔΔG) analysis, experimental pKa data curation, assessment of experimental conditions, evaluation of machine-learning-based protein stability predictions |
+| **Structural bioinformatics and visualization** | AlphaFold, homology modeling, BLAST, multiple sequence alignment, VMD, PyMOL, Chimera/ChimeraX, Open Babel |
+| **Scientific programming and HPC** | Python, R, NumPy, Pandas, Matplotlib, Linux, Bash, Slurm, Palmetto HPC cluster |
+| **Machine learning (coursework and training)** | Machine Learning Specialization (DeepLearning.AI / Stanford Online, Coursera), scikit-learn, TensorFlow, Keras (Coursera) |
 
 ## Selected publications
 
