@@ -1,49 +1,42 @@
 # Pitambar Poudel
 
-**Computational Biophysics and Bioinformatics Researcher**  
-Ph.D. Candidate in Physics | Clemson University
+**Computational Biophysics Researcher | Structure-Based Drug Discovery & Molecular Modeling**
 
-I investigate how changes in protein structure, dynamics, and interactions contribute to disease, and how molecular-level understanding can inform structure-based drug discovery.
-
-My research combines molecular dynamics simulations, virtual screening, structural bioinformatics, and analysis of experimental protein data. I am particularly interested in disease-associated protein variants and small-molecule modulation of protein function.
+I am a computational biophysics researcher and Ph.D. candidate in Physics at Clemson University, with seven peer-reviewed publications, including three as first author, seeking research scientist opportunities in pharma and biotech as well as relevant postdoctoral opportunities.
 
 ## Selected research
 
-### Creatine transport and creatine transporter deficiency (SLC6A8)
+### Calpain: Structure-based drug discovery and regulation
 
-- Developed a hybrid steered/targeted molecular dynamics protocol to overcome conformational sampling limitations encountered with constant-force steered MD.
-- Reproduced the expected sequential intracellular release of sodium, creatine, and sodium in four of five assisted simulations.
-- Identified a water-assisted transport mechanism in which binding-pocket hydration weakens interactions with creatine and sodium ions before release.
-- Currently investigating how disease-associated SLC6A8 variants impair creatine transport.
+In my research on calpain proteases, I designed and executed a large-scale virtual screening strategy targeting the CAPN2–CAPNS1 protein–protein interface. Experimentally testing approximately 3.6 million compounds was not practical, so the challenge was to identify a small number of promising candidates. I prioritized 20 candidates for experimental testing, seven of which altered calpain activity (five inhibitors and two enhancers).
 
-**Publication:** [From extracellular entry to intracellular release: A water-assisted transport cycle for creatine in SLC6A8](https://doi.org/10.1002/pro.70671) — *Protein Science*, 2026.
-
-### Calpain: structure-based drug discovery and regulation
-
-- Designed and executed a virtual screening strategy targeting the CAPN2–CAPNS1 protein–protein interface, prioritizing 20 candidates from approximately 3.6 million compounds.
-- Experimental testing by collaborators identified seven compounds that altered calpain activity (five inhibitors and two enhancers).
-- Used molecular simulations to investigate the conformational and allosteric basis of changes in protease activity.
+The identified compounds altered protease activity but had relatively small effects on subunit binding. I used molecular simulations to investigate this discrepancy, finding evidence for a conformational and allosteric explanation. This work involved collaboration with experimental researchers at Queen's University and contributed to two peer-reviewed publications.
 
 **Publication:** [In Silico Screening for Small Molecules to Alter Calpain Proteolysis through Modulating Conformation Changes Induced by Heterodimerization](https://doi.org/10.1021/acs.jcim.5c00258) — *Journal of Chemical Information and Modeling*, 2025.
 
-### Experimental protein data and computational predictions
+### SLC6A8: Creatine transport mechanism and disease-associated variants
 
-- Analyze experimental protein stability changes (ΔΔG), including how measurement conditions affect the evaluation of machine-learning-based predictors.
-- Co-curate experimental protein pKa measurements from primary literature for future machine-learning model development.
+Another focus of my research is understanding the molecular mechanisms of creatine transport in SLC6A8, which is associated with creatine transporter deficiency (CTD). When initial constant-force steered molecular dynamics simulations failed to reproduce essential conformational changes of the transporter, I developed a hybrid steered-and-targeted molecular dynamics protocol to reconstruct the assisted transport cycle within a reasonable simulation time.
+
+The protocol reproduced the expected sequential intracellular release of ions and creatine in four of five simulations. I also identified a water-assisted mechanism in which hydration of the binding pocket weakens protein interactions with creatine and sodium ions prior to their release. I am currently extending this research to understand how disease-associated mutations disrupt transport function.
+
+**Publication:** [From extracellular entry to intracellular release: A water-assisted transport cycle for creatine in SLC6A8](https://doi.org/10.1002/pro.70671) — *Protein Science*, 2026.
+
+### Experimental protein data and machine learning
+
+Alongside these projects, I am involved in collaborative machine-learning research in computational biophysics. This includes curating experimental protein pKa measurements for machine-learning model development, analyzing how experimental conditions affect reported protein stability changes (ΔΔG) and the evaluation of stability predictors, and exploring machine-learning approaches to protein–protein interactions.
 
 ## Research methods and tools
 
 | Area | Methods and tools |
 | --- | --- |
+| Structure-based drug discovery | Virtual screening, molecular docking, protein–protein interface targeting, binding-pocket characterization, protein–ligand interaction analysis |
 | Molecular modeling and simulation | AMBER, NAMD, GROMACS, steered and targeted MD, trajectory analysis, MM/PBSA |
-| Structure-based drug discovery | Virtual screening, molecular docking, binding-pocket characterization, protein–ligand interaction analysis |
 | Structural bioinformatics | AlphaFold, homology modeling, BLAST, multiple sequence alignment |
 | Scientific visualization | VMD, PyMOL, Chimera/ChimeraX, Matplotlib |
 | Scientific computing | Python, R, NumPy, Pandas, Bash, Linux, Slurm, HPC |
 
-## Publications
-
-Seven peer-reviewed publications, including three as first author.
+## Selected publications
 
 - [From extracellular entry to intracellular release: A water-assisted transport cycle for creatine in SLC6A8](https://doi.org/10.1002/pro.70671) — *Protein Science*, 2026.
 - [In Silico Screening for Small Molecules to Alter Calpain Proteolysis through Modulating Conformation Changes Induced by Heterodimerization](https://doi.org/10.1021/acs.jcim.5c00258) — *Journal of Chemical Information and Modeling*, 2025.
@@ -57,8 +50,10 @@ Seven peer-reviewed publications, including three as first author.
 - **M.S. in Physics**, Clemson University — 2025
 - **B.Sc. in Physics**, Tribhuvan University — 2019
 
+## Research interests and career direction
+
+As I approach completion of my Ph.D., my goal is to apply computational biophysics and structure-based approaches to understanding disease mechanisms and contributing to drug discovery.
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/pitambar-poudel-69994215a) · [Google Scholar](https://scholar.google.com/citations?user=_VV9Y1wAAAAJ&hl=en)
-
-I am interested in research scientist and postdoctoral opportunities in computational biophysics, molecular mechanisms of disease, and structure-based drug discovery.
